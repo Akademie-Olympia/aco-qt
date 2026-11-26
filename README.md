@@ -15,5 +15,5 @@ widgets, Breeze icons are recoloured to the palette, and the fonts are the ACO o
 aco-hypr sets `QT_QPA_PLATFORMTHEME=qt6ct` and the two `XDG_*_DIRS` entries for the session. Open apps pick up a new palette when they are restarted.
 Adjust fonts or icons with `qt6ct` (it writes this file) or by editing it.
 
-Package: `aco-arch-dotfiles-qt`. Dependencies: qt6ct, breeze, breeze-icons, aco-theme.
+Package: `aco-arch-dotfiles-qt6ct`. Dependencies: qt6ct, breeze, breeze-icons, aco-theme.
 Details: [PACKAGING.md](PACKAGING.md). [MIT licence](LICENSE).

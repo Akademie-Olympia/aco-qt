@@ -1,5 +1,5 @@
 # Package-local recipe. Stage checksummed sources with packaging/arch/build.sh.
-pkgname=aco-arch-dotfiles-qt
+pkgname=aco-arch-dotfiles-qt6ct
 pkgver=0.1.0
 pkgrel=1
 pkgdesc='Qt and KDE apps (Dolphin) in the ACO theme through qt6ct'
